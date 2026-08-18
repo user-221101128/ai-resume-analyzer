@@ -36,7 +36,7 @@ OPENAI_MODEL=gpt-4o-mini
 PORT=5000
 ```
 
-Get a key at https://platform.openai.com/api-keys — you'll need billing enabled
+Get a key at [https://platform.openai.com/api-keys](https://console.groq.com/keys) — you'll need billing enabled
 on the OpenAI account for API usage (this is separate from a ChatGPT
 subscription).
 
